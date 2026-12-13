@@ -35,6 +35,8 @@ I enjoy turning real-world needs into useful products — from e-commerce and pa
 
 [![Contribution activity graph](https://github-readme-activity-graph.vercel.app/graph?username=kellyvin868-source&theme=github-compact&hide_border=true&area=true)](https://github.com/kellyvin868-source)
 
+![GitHub contribution snake](https://raw.githubusercontent.com/kellyvin868-source/kellyvin868-source/output/github-snake.svg)
+
 </div>
 
 ---
