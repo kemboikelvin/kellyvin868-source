@@ -29,6 +29,14 @@ I enjoy turning real-world needs into useful products — from e-commerce and pa
 **Backend:** Node.js, Express, REST APIs  
 **Data & delivery:** MongoDB, Docker, OpenAPI
 
+## Contribution activity
+
+<div align="center">
+
+[![Contribution activity graph](https://github-readme-activity-graph.vercel.app/graph?username=kellyvin868-source&theme=github-compact&hide_border=true&area=true)](https://github.com/kellyvin868-source)
+
+</div>
+
 ---
 
 <div align="center">
