@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Kelly 👋
+# Hi, I'm Kelvin 👋
 
 ### Full-stack developer building practical web experiences
 
